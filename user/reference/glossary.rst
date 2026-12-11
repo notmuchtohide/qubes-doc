@@ -126,7 +126,7 @@ Qube types and properties
       - Technical note: Named disposables are useful for certain :term:`service qube`\ s, where the combination of persistent device assignment and ephemeral qube state is desirable.
 
    management qube
-      A :term:`qube` used for automated management of a Qubes OS installation via :doc:`/user/advanced-topics/salt`.
+      A :term:`qube` used for automated management of a Qubes OS installation.
 
    net qube
       A property of any qube that tells the system which (if any) :term:`service qube` to use to connect to the network.
